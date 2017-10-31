@@ -1,10 +1,19 @@
-# FloripaSat Goundstation Wiki
+# FloripaSat GRS Wiki
 
 ## Software
-* Groundstation software is written in Python and uses Qt for the interface.
-* All the software was developed with Eclipse Classic and QtDesigner.
+
+![](https://github.com/floripasat/grs/blob/master/doc/fsat-grs-window.png)
 
 ## Hardware
-* The groundstation uses a SDR (Fitipower FC0012 tuner) and a antenna.
-* The SDR must read the following frequencies: 145.9 MHz for Beacon and 437.9 MHz for Telemetry
 
+* RTL-SDR 820T2
+* FunCube Dongle Pro+
+* USRP
+* Folded Yagi UHF Band Antenna
+* VHF Band Antenna (Soon)
+
+## References
+
+All source code of the project can be found in [GitHub](https://github.com/floripasat).
+
+The official website of the project is [www.floripasat.ufsc.br](www.floripasat.ufsc.br).
