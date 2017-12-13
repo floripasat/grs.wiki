@@ -8,6 +8,8 @@
 
 ## Tutorials
 
+* [Building and Installing](https://github.com/floripasat/grs/wiki/Building-and-Installing)
+
 ## Contributing
 
 * [Guidelines](https://github.com/floripasat/grs/wiki/Contribution-guidelines)
