@@ -39,4 +39,4 @@ The ground station must be able to receive data at a rate of 1200 and 2400 bps.
 The ground station should be licensed by ANATEL and be responsible by radioamateur class A.
 
 12. How ground Station receive the beacon data?  
-First, the ground station reception must be on all the time, and should be send telecommands when FloripaSat pass on Florianópolis view using the RTL-SDR dongle to receive the beacon data.
+The downlink is composed by telemetry and beacon signals.  To receive,  first of all, it should track a specific satellite and kwon the it schedule pass by GPredict (this case at Florianópolis) and position the antenna. The signals can be caught and visualize on real time or off-line for aftermost analysis. The ground station reception must be on all the time, and should be send telecommands when FloripaSat pass on Florianópolis view using the RTL-SDR dongle to receive the beacon data.
