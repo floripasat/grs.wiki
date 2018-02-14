@@ -1,5 +1,6 @@
 # FloripaSat GRS Wiki
-Ground Station (GRS) is the communication module of FloiripaSat I on Earth. Its responsible to communicate with satellite and receive information about how is working. 
+Ground Station (GRS) is the communication module of FloiripaSat I on Earth. Its responsible to communicate with satellite and receive information about how is working. GRS is composed of hardware and software. The components include antenna, transceiver, filters, amplifiers and a personal computer with orbital-prediction software, encode e decode data.
+
 
 ## Software
 Once the data was received, some information may be converted to understandable information, since the data is send in raw form.    
