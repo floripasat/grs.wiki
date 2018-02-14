@@ -35,8 +35,8 @@ The ground station must be able to send data at a rate of 2400 bps.
 10. What is the transmission rate to receive a command?  
 The ground station must be able to receive data at a rate of 1200 and 2400 bps.
 
-11. What company is Ground Station licensed? 
+11. What company is Ground Station licensed?  
 The ground station should be licensed by ANATEL and be responsible by radioamateur class A.
 
-12. How ground Station receive the beacon data?
+12. How ground Station receive the beacon data?  
 First, the ground station reception must be on all the time, and should be send telecommands when FloripaSat pass on Florianópolis view using the RTL-SDR dongle to receive the beacon data.
