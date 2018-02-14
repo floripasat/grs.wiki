@@ -1,3 +1,5 @@
+The Requirements for GRS module (Ground Station) for the FloripaSat Project are listed below.
+
 1. The ground station must be able to identify the beacon transmitted by the FloripaSat.
 
 2. The ground station must be able to communicate with the FloripaSat through the TT&C via NGHam protocol.
