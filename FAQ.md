@@ -1,15 +1,15 @@
-**1. What is GRS? What is for?**    
-Ground Station (GRS) is the communication module of FloiripaSat I on Earth. Its responsible to communicate with satellite and receive information about how is working the satellite. 
+**1. What is GRS? What is it for?**    
+Ground Station (GRS) is the communication module of FloripaSat I on Earth. It's responsible to communicate with the satellite and receive information about how it is working. 
 
 **2. How to send a command to the satellite?**  
 First of all, GRS must switch from reception to transmission on UHF band.
 
 **3. How to clone our Ground Station to another user?**    
 
-**4. How Ground Station communicate with satellite?**  
+**4. How does Ground Station communicate with satellite?**  
 The ground station must use the USRP B210 SDR to communicate with FloripaSat.
 
-**5.  Which frequencies are used by Ground Station?**  
+**5. Which frequencies are used by Ground Station?**  
     The frequencies used are:  
 *    144-148 Mhz to beacon;
 *    435-438 Mhz to telemetry.
@@ -17,7 +17,7 @@ The ground station must use the USRP B210 SDR to communicate with FloripaSat.
 **6. What is the minimum power needed to transmit from Ground Station?**  
 The ground station must transmit at least 40 W on telecommand.
  
-**7. What kind of signals the Ground Station receive?**  
+**7. What kind of signals the Ground Station receives?**  
 The ground station must receive:
 * Voltage, current and charge of batteries;
 * Voltage and current of solar panels;
@@ -38,5 +38,5 @@ The ground station must be able to receive data at a rate of 1200 and 2400 bps.
 **11. What company is Ground Station licensed?**  
 The ground station should be licensed by ANATEL and be responsible by radioamateur class A.
 
-**12. How ground Station receive the beacon data?**  
-The downlink is composed by telemetry and beacon signals.  To receive,  first of all, it should track a specific satellite and kwon the it schedule pass by GPredict (this case at Florianópolis) and position the antenna. The signals can be caught and visualize on real time or off-line for aftermost analysis. 
+**12. How does ground Station receive the beacon data?**  
+The downlink is composed by telemetry and beacon signals.  To receive,  first of all, it should track a specific satellite and know its schedule pass by GPredict (this case at Florianópolis) and position the antenna. The signals can be caught and visualized in real time or off-line for aftermost analysis. 
