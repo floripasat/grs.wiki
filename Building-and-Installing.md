@@ -20,6 +20,11 @@ After all the dependencies are met, follow the instructions below:
 ``
 $ sudo dpkg -i floripasat-grs_0.1-0_ubuntu.deb
 ``
+1. Download the FPGA images to load into the USRP (only required to transmit data using the Ettus SDRs):
+``
+$ uhd_images_downloader
+``
+
 > You can also install it using the graphical interface of the Ubuntu package manager (opening the .deb package).
 
 > Note: To execute the program in a terminal, use the command 
