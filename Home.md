@@ -14,4 +14,4 @@ To interpret data, we use the FloripaSat Packet Analyzer software. It can receiv
 * FunCube Dongle Pro+
 * USRP
 * Folded Yagi UHF Band Antenna
-* VHF Band Antenna (Soon)
+* VHF Band Antenna
