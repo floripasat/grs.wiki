@@ -6,8 +6,14 @@ The necessary dependencies are:
 * gr-osmosdr (>= 0.1.4)
 * libgtkmm-3.0-1v5 (>= 3.18.0)
 * python-matplotlib (>= 1.5.1)
+* gqrx-sdr (>= 2.5.1)
 
 The program should work in Ubuntu 16.04 or later, and probably any Debian-like distribution (check all the dependencies first).
+
+To compile the source code, the following dependencies are also required:
+
+* libgtkmm-3.0-dev (>= 3.18.0)
+* gnuradio-dev (>= 3.7.9)
 
 ## Installing
 
