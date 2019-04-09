@@ -2,9 +2,11 @@
 
 ## Dependencies
 
-* libgtkmm-3.0-dev
-* gnuradio
-* gr-osmosdr
+* gnuradio-dev (>= 3.7.9)
+* gr-osmosdr (>= 0.1.4)
+* libgtkmm-3.0-dev (>= 3.18.0)
+* python-matplotlib (>= 1.5.1)
+* gqrx-sdr (>= 2.5.1)
 
 ## GUI Design
 
@@ -12,15 +14,7 @@
 
 ## Building
 
-In the main directory, run the following command:
-
-> make -j4
-
-The compiled executable will be in a directory called "build".
-
-If you want to compile to a different directory, you can use the following command:
-
-> make -j4 BUILD_DIR=\<dir\>
+Building instructions can be found [here](https://github.com/floripasat/grs/wiki/Building-and-Installing).
 
 ## Tested SDRs
 
