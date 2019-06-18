@@ -1,4 +1,4 @@
-To install the software in Ubuntu 18.04 (or a more recent version as well), follow the instruction below:
+To install the software in Ubuntu 18.04 (or a more recent version as well), follow the instructions below:
 
 1. Open the terminal.
 2. Run the command: ```sudo apt install gnuradio gr-osmosdr libgtkmm-3.0-1v5 python-matplotlib gqrx-sdr```.
