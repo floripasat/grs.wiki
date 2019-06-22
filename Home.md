@@ -8,12 +8,4 @@ Once the data is received, some information may be converted to understandable i
 
 To interpret data, we use the FloripaSat-GRS software. It can receive in real time or from a recorded raw file on computer.
 
-![](https://github.com/floripasat/grs/blob/master/doc/fsat-grs-window.png)
-
-## Hardware
-
-* RTL-SDR 820T2
-* FunCube Dongle Pro+
-* USRP
-* Folded Yagi UHF Band Antenna
-* VHF Band Antenna
+![](https://github.com/floripasat/grs/blob/master/doc/img/fsat-grs-window.png)
