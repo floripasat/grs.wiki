@@ -1,4 +1,4 @@
-![](https://github.com/floripasat/grs/blob/master/doc/fsat-grs-window.png)
+![](https://github.com/floripasat/grs/blob/master/doc/img/fsat-grs-window.png)
 
 ## Dependencies
 
@@ -20,3 +20,4 @@ Building instructions can be found [here](https://github.com/floripasat/grs/wiki
 
 * RTL-SDR 820T2
 * FunCube Dongle Pro+ (With a sample rate of 192 ksps)
+* USRP B210
