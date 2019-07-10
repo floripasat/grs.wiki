@@ -9,6 +9,7 @@
 
 * [Building and Installing](https://github.com/floripasat/grs/wiki/Building-and-Installing)
 * [Installing in Ubuntu 18.04](https://github.com/floripasat/grs/wiki/Installing-in-Ubuntu-18.04)
+* [Receiving Beacon Packets](https://github.com/floripasat/grs/wiki/Receiving-Beacon-Packets)
 
 ## Contributing
 
