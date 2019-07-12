@@ -5,7 +5,7 @@ The necessary dependencies are:
 * gnuradio (>= 3.7.9)
 * gr-osmosdr (>= 0.1.4)
 * libgtkmm-3.0-1v5 (>= 3.18.0)
-* python-matplotlib (>= 1.5.1)
+* python3-matplotlib (>= 1.5.1)
 * gqrx-sdr (>= 2.5.1)
 
 The program should work in Ubuntu 16.04 or later, and probably any Debian-like distribution (check all the dependencies first).
@@ -24,7 +24,7 @@ After all the dependencies are met, follow the instructions below:
 1. Go to the directory with the downloaded file.
 1. Execute the command
 ``
-$ sudo dpkg -i floripasat-grs_0.1-0_ubuntu.deb
+$ sudo dpkg -i floripasat-grs_0.7-0_ubuntu18.04.deb
 ``
 1. Download the FPGA images to load into the USRP (only required to transmit data using the Ettus SDRs):
 ``
