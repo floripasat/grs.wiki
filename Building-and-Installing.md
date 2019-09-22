@@ -44,7 +44,7 @@ If necessary, you can also compile the program from its source files.
 
 1. To get the most recent code (but maybe unstable):
 ``
-$ git clone https://github.com/floripasat/grs.h
+$ git clone https://github.com/floripasat/grs.git
 ``
 . Or download the source files from the latest release [here](https://github.com/floripasat/grs/releases) (stable version).
 1. In the main directory of the downloaded files, execute the command
